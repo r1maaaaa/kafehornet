@@ -8,7 +8,6 @@ Kopiera texterna härifrån så slipper du skriva dem själv. Alla uppgifter är
 **Navigering:** Start · Meny · Boka bord
 **Mobilknapp:** Meny ☰
 
-**Sidfot**
 - Hitta hit: Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorgets tunnelbana.
 - Öppettider: Måndag–fredag 07.30–18.00. Lördag–söndag 09.00–17.00.
 - Kontakt: hej@kafehornet.example · 08-123 456 78

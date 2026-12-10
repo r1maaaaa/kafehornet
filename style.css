@@ -1,0 +1,562 @@
+/* GRUNDINSTÄLLNINGAR */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fbf7f2;
+  color: #2b2118;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  width: calc(100% - 48px);
+  margin: 0 auto;
+}
+
+/* RUBRIKER */
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  color: #2b2118;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 34px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* LÄNKAR */
+
+a {
+  color: #b5502b;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #8f3e20;
+}
+
+/* HEADER - SIDHUVUD */
+
+header {
+  background-color: #fbf7f2;
+  border-bottom: 1px solid #e6dccf;
+  padding: 12px 0;
+}
+
+.header-content {
+  min-height: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2b2118;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navigation a {
+  color: #2b2118;
+  font-weight: 600;
+}
+
+.navigation a.active {
+  color: #b5502b;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.menu-toggle {
+  display: none;
+  background-color: transparent;
+  color: #2b2118;
+  border: 1px solid #b5502b;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* KNAPPAR */
+
+.button {
+  display: inline-block;
+  background-color: #b5502b;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #8f3e20;
+  color: white;
+}
+
+/* STARTSIDAN - HERO */
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding-top: 55px;
+  padding-bottom: 85px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero img {
+  width: 45%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* VECKANS FAVORITER */
+
+.favorites {
+  padding-bottom: 80px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background-color: white;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  font-size: 20px;
+}
+
+.card-content p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #b5502b;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ÖPPET JUST NU */
+
+.opening {
+  background-color: #f1e8dc;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 80px;
+}
+
+.opening p {
+  margin-bottom: 12px;
+}
+
+.opening a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: underline;
+}
+
+/* FOOTER - SIDFOT */
+
+footer {
+  background-color: #f1e8dc;
+  color: #2b2118;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-content > div {
+  flex: 1;
+}
+
+.footer-content h3 {
+  font-size: 20px;
+}
+
+.footer-content p {
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+
+.footer-content a {
+  text-decoration: underline;
+}
+
+.copyright {
+  max-width: 1100px;
+  width: calc(100% - 48px);
+  margin: 20px auto 0;
+  padding-top: 10px;
+  font-size: 14px;
+  color: #756b61;
+}
+
+/* MENYSIDAN */
+
+.menu-intro {
+  padding-top: 35px;
+  padding-bottom: 25px;
+}
+
+.menu-section {
+  margin-bottom: 30px;
+}
+
+.menu-section h2 {
+  border-bottom: 2px solid #e6dccf;
+  padding-bottom: 12px;
+  margin-bottom: 15px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6dccf;
+}
+
+.menu-item p {
+  color: #756b61;
+  font-size: 14px;
+  margin-top: 2px;
+  margin-bottom: 0;
+}
+
+.menu-item .price {
+  white-space: nowrap;
+  font-size: 16px;
+}
+
+.vegan {
+  display: inline-block;
+  background-color: #5e7f5a;
+  color: white;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+/* BOKNINGSSIDAN */
+
+.booking-intro {
+  padding-top: 45px;
+  padding-bottom: 25px;
+}
+
+.booking-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 45px;
+  padding-bottom: 80px;
+}
+
+.booking-form {
+  background-color: transparent;
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d6cbbf;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 16px;
+  font-family: inherit;
+  color: #2b2118;
+}
+
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid #b5502b;
+  outline-offset: 2px;
+}
+
+/* FELMEDDELANDEN */
+
+.form-group input.error,
+.form-group select.error,
+.form-group textarea.error {
+  border: 2px solid #c0392b;
+}
+
+.error-message {
+  color: #c0392b;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* BRA ATT VETA */
+
+.info-box {
+  background-color: #f1e8dc;
+  border-radius: 12px;
+  padding: 25px;
+  align-self: start;
+}
+
+.info-box h2 {
+  font-size: 28px;
+}
+
+.info-box ul {
+  padding-left: 22px;
+}
+
+/* BOKNINGSBEKRÄFTELSE */
+
+.confirmation {
+  background-color: #e4eee2;
+  color: #315333;
+  border: 1px solid #5e7f5a;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.confirmation h2 {
+  color: #315333;
+}
+
+/* MOBILANPASSNING - UNDER 700 PX */
+
+@media (max-width: 699px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  /* Mobilmeny */
+
+  .header-content {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navigation {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 15px;
+    padding-top: 20px;
+  }
+
+  .navigation.open {
+    display: flex;
+  }
+
+  /* Hero */
+
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+    padding-top: 35px;
+    padding-bottom: 50px;
+  }
+
+  .hero img {
+    width: 100%;
+  }
+
+  /* Favoritkort */
+
+  .card-container {
+    flex-direction: column;
+  }
+
+  .card img {
+    aspect-ratio: 3 / 2;
+  }
+
+  /* Öppettider */
+
+  .opening {
+    padding: 25px;
+    margin-bottom: 50px;
+  }
+
+  /* Footer */
+
+  .footer-content {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  /* Meny */
+
+  .menu-intro {
+    padding-top: 30px;
+  }
+
+  .menu-item {
+    gap: 12px;
+  }
+
+  /* Bokning */
+
+  .booking-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .booking-form {
+    padding: 0;
+  }
+
+  .info-box {
+    padding: 20px;
+  }
+}
+
+/* MENY - placering av namn, pris och beskrivning */
+
+.menu-item {
+  display: block;
+}
+
+.menu-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-item-top h3 {
+  font-size: 18px;
+  margin-bottom: 0;
+}
+
+.menu-item p {
+  color: #756b61;
+  font-size: 14px;
+  margin-top: 2px;
+  margin-bottom: 0;
+}
+
+/* BOKNING - formulär och bra att veta */
+
+.booking-form,
+.confirmation {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.info-box {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* MOBIL - bokningssidan */
+
+@media (max-width: 699px) {
+  .booking-form,
+  .confirmation,
+  .info-box {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}

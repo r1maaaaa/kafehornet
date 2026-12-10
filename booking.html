@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kafé Hörnet - Boka bord</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="container header-content">
+        <a href="index.html" class="logo">Kafé Hörnet</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Öppna menyn"
+        >
+          Meny ☰
+        </button>
+
+        <nav class="navigation">
+          <a href="index.html">Start</a>
+          <a href="menu.html">Meny</a>
+          <a href="booking.html" class="active" aria-current="page"
+            >Boka bord</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="booking-intro">
+        <h1>Boka bord</h1>
+        <p>
+          Fyll i formuläret så bekräftar vi via e-post inom en timme under
+          öppettid. Sällskap över 8 personer: ring oss.
+        </p>
+      </section>
+
+      <div class="booking-container">
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="form-group">
+            <label for="name">Namn</label>
+            <input type="text" id="name" name="name" required />
+            <span class="error-message" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-post</label>
+            <input type="email" id="email" name="email" required />
+            <span class="error-message" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Datum</label>
+            <input type="date" id="date" name="date" required />
+            <span class="error-message" id="date-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="time">Tid</label>
+            <select id="time" name="time" required>
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="12:00">12:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="people">Antal personer</label>
+            <input
+              type="number"
+              id="people"
+              name="people"
+              min="1"
+              max="8"
+              required
+            />
+            <span class="error-message" id="people-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Meddelande (frivilligt)</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="button">Skicka bokning</button>
+        </form>
+
+        <div id="confirmation" class="confirmation" hidden></div>
+
+        <aside class="info-box">
+          <h2>Bra att veta</h2>
+          <ul>
+            <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+            <li>Vi har barnstolar och plats för barnvagn.</li>
+            <li>Hundar är välkomna på uteserveringen.</li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div>
+          <h3>Hitta hit</h3>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
+        </div>
+
+        <div>
+          <h3>Öppettider</h3>
+          <p>Måndag-fredag 07.30-18.00</p>
+          <p>Lördag-söndag 09.00-17.00</p>
+        </div>
+
+        <div>
+          <h3>Kontakt</h3>
+          <p>
+            <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a>
+          </p>
+          <p>08-123 456 78</p>
+        </div>
+      </div>
+
+      <p class="copyright">© Kafé Hörnet 2026</p>
+    </footer>
+  </body>
+</html>
